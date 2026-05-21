@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<VXA Version="1.1">
+  <Simulator>
+    <Integration Integrator="0" DtFrac="0.9" />
+    <Damping BondDampingZ="1" ColDampingZ="0.8" />
+    <Gravity GravEnabled="1" GravAcc="-9.81" />
+    <StopCondition StopConditionType="2" StopConditionValue="1.0" />
+    <RecordHistory RecordStepSize="100" RecordVoxel="1" />
+  </Simulator>
+  <Environment>
+    <Fixed_Regions />
+    <Forced_Regions />
+    <Thermal TempEnabled="1" TempBase="25" TempAmplitude="39" TempPeriod="0.25" />
+  </Environment>
+  <VXC Version="0.94">
+    <Structure replace="0" Compression="ASCII_READABLE">
+      <X_Voxels>6</X_Voxels>
+      <Y_Voxels>6</Y_Voxels>
+      <Z_Voxels>6</Z_Voxels>
+      <Data>
+        <Layer>0, 0, 2, 1, 0, 3, 3, 0, 1, 0, 0, 3, 0, 0, 0, 1, 3, 3, 0, 0, 0, 0, 2, 3, 0, 2, 0, 2, 2, 1, 3, 0, 2, 1, 2, 1</Layer>
+        <Layer>0, 0, 1, 0, 0, 0, 3, 0, 3, 2, 2, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 2, 2, 0, 0, 0, 1, 3, 2, 0, 3, 0, 2, 0, 2</Layer>
+        <Layer>0, 0, 3, 0, 0, 0, 0, 1, 0, 0, 0, 2, 1, 0, 0, 2, 1, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 3, 0, 1, 0, 1</Layer>
+        <Layer>0, 1, 0, 0, 0, 0, 3, 1, 2, 0, 0, 0, 0, 3, 0, 1, 3, 0, 1, 3, 3, 3, 0, 0, 0, 2, 0, 0, 1, 2, 0, 0, 0, 1, 2, 0</Layer>
+        <Layer>0, 0, 2, 2, 2, 1, 0, 2, 0, 1, 2, 3, 0, 0, 3, 0, 0, 0, 0, 2, 3, 0, 0, 2, 0, 3, 1, 1, 0, 1, 1, 0, 2, 2, 2, 0</Layer>
+        <Layer>3, 1, 0, 1, 0, 0, 3, 1, 3, 0, 2, 0, 2, 0, 0, 0, 3, 3, 1, 3, 0, 3, 0, 2, 1, 0, 0, 0, 0, 3, 0, 1, 0, 1, 0, 1</Layer>
+      </Data>
+    </Structure>
+    <Palette>
+      <Material ID="1">
+        <Name>passive</Name>
+        <Mechanical>
+          <MatType>0</MatType>
+          <Elastic_Mod>1e6</Elastic_Mod>
+          <Density>1e3</Density>
+          <Poissons_Ratio>0.35</Poissons_Ratio>
+          <CTE>0</CTE>
+          <uStatic>1.0</uStatic>
+          <uDynamic>0.5</uDynamic>
+        </Mechanical>
+      </Material>
+      <Material ID="2">
+        <Name>active (+)</Name>
+        <Mechanical>
+          <MatType>1</MatType>
+          <Elastic_Mod>5e5</Elastic_Mod>
+          <Density>1e3</Density>
+          <Poissons_Ratio>0.35</Poissons_Ratio>
+          <CTE>0.01</CTE>
+          <uStatic>1.0</uStatic>
+          <uDynamic>0.5</uDynamic>
+          <PhaseOffset>0</PhaseOffset>
+        </Mechanical>
+      </Material>
+      <Material ID="3">
+        <Name>active (−)</Name>
+        <Mechanical>
+          <MatType>1</MatType>
+          <Elastic_Mod>5e5</Elastic_Mod>
+          <Density>1e3</Density>
+          <Poissons_Ratio>0.35</Poissons_Ratio>
+          <CTE>0.01</CTE>
+          <uStatic>1.0</uStatic>
+          <uDynamic>0.5</uDynamic>
+          <PhaseOffset>180</PhaseOffset>
+        </Mechanical>
+      </Material>
+    </Palette>
+  </VXC>
+</VXA>

@@ -1,0 +1,6 @@
+condition,U_statistic,p_value,significant
+no_crossover,16666.0,0.469189347983736,False
+no_connectivity,8338.0,4.452016636901112e-17,True
+random_selection,477.0,1.352548779562667e-58,True
+single_material,0.0,1.587699049229741e-70,True
+no_mutation,5354.0,4.8545560825137906e-30,True

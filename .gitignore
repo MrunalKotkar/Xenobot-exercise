@@ -1,0 +1,45 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data directories (too large / auto-generated)
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+
+# Legacy baseline runs (pre-milestone results)
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db
+*Zone.Identifier
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# pytest cache
+.pytest_cache/
+
+# Environment files
+.env
+*.env
