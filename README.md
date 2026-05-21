@@ -1,6 +1,6 @@
 # Evolving Life: Designing Xenobot-Inspired Soft Robots
 
-A complete Python implementation of the Xenobot computational morphogenesis pipeline —
+A complete Python implementation of the Xenobot computational morphogenesis pipeline:
 voxel-based evolutionary design of soft-bodied robots using DEAP, NumPy, and a
 mass-spring physics simulator.
 
@@ -48,10 +48,10 @@ xenobot-exercise/
 ├── src/xenobot_alife/
 │   ├── representation.py     M1: Voxel genome, LCC repair, VXA serialisation
 │   ├── simulator.py          M1: NumPy mass-spring physics (evosoro-equivalent)
-│   ├── fitness.py            M1: evaluate_genome() — DEAP-compatible 1-tuple
+│   ├── fitness.py            M1: evaluate_genome(): DEAP-compatible 1-tuple
 │   ├── body.py               M1: BodyGenome (2-D, for cleanup env)
 │   ├── controller.py         Oscillator controller for 2-D env
-│   ├── env.py                CleanupEnv — debris-collection environment
+│   ├── env.py                CleanupEnv: debris-collection environment
 │   ├── evolution.py          Simple (mu+lambda) EA for cleanup env
 │   ├── ea.py                 M2: DEAP EA, 3 mutation operators, 2 crossovers,
 │   │                              diversity(), run_evolution(), ablation helpers
@@ -86,7 +86,7 @@ xenobot-exercise/
 
 ## Reproducing Each Milestone
 
-### Milestone 1 — Representation, Encoding & Fitness
+### Milestone 1: Representation, Encoding & Fitness
 
 ```bash
 pytest tests/test_milestone1.py -v    # 58 tests
@@ -97,7 +97,7 @@ jupyter nbconvert --to notebook --execute \
 Key outputs: genome visualisations, search-space analysis, connectivity distributions,
 complexity budget threshold (N=75 for >=1 s/eval on CPU with NumPy backend).
 
-### Milestone 2 — Evolutionary Algorithm
+### Milestone 2: Evolutionary Algorithm
 
 ```bash
 pytest tests/test_ea.py -v            # 54 tests
@@ -110,7 +110,7 @@ Key outputs: baseline EA (0.50 voxels best in 100 gen), operator comparison
 (random_flip best at gen 80: 0.220 vs block 0.185 vs grow_shrink 0.146),
 diversity analysis, neutral network (87.8% neutral fraction at +/-10% tolerance).
 
-### Milestone 3 — Full Evolution + Ablation
+### Milestone 3: Full Evolution + Ablation
 
 ```bash
 jupyter nbconvert --to notebook --execute \
@@ -119,13 +119,13 @@ jupyter nbconvert --to notebook --execute \
 ```
 
 Key outputs in `milestone3_results/`:
-- `scaled_run_log.csv` — 200-generation logbook (best fitness 0.489 voxels)
-- `ablation_fitness_curves.png` — 6-condition comparison with 95% CI
-- `ablation_mw_tests.csv` — Mann-Whitney U p-values vs. baseline
-- `best_robots_3d.png` — 3-D renders of top-3 evolved bodies
-- `best_genome.vxa` — VoxCraft-sim-ready XML for best genome
+- `scaled_run_log.csv`: 200-generation logbook (best fitness 0.489 voxels)
+- `ablation_fitness_curves.png`: 6-condition comparison with 95% CI
+- `ablation_mw_tests.csv`: Mann-Whitney U p-values vs. baseline
+- `best_robots_3d.png`: 3-D renders of top-3 evolved bodies
+- `best_genome.vxa`: VoxCraft-sim-ready XML for best genome
 
-### Milestone 4 — Multi-Objective + MAP-Elites
+### Milestone 4: Multi-Objective + MAP-Elites
 
 ```bash
 jupyter nbconvert --to notebook --execute \
@@ -134,10 +134,10 @@ jupyter nbconvert --to notebook --execute \
 ```
 
 Key outputs in `milestone4_results/`:
-- `pareto_front.png` — NSGA-II Pareto front (distance vs. voxel count)
-- `hypervolume_comparison.png` — NSGA-II HV=82.27 vs. random HV=32.69 (2.52x)
-- `map_elites_analysis.png` — behaviour-space coverage (36% of 10x10 grid)
-- `q25_structural_motifs.png` — top-5 body cross-sections
+- `pareto_front.png`: NSGA-II Pareto front (distance vs. voxel count)
+- `hypervolume_comparison.png`: NSGA-II HV=82.27 vs. random HV=32.69 (2.52x)
+- `map_elites_analysis.png`: behaviour-space coverage (36% of 10x10 grid)
+- `q25_structural_motifs.png`: top-5 body cross-sections
 
 ---
 
@@ -155,7 +155,7 @@ Test breakdown:
 
 ---
 
-## VoxCraft-sim Integration (Optional — Milestone 3)
+## VoxCraft-sim Integration (Optional: Milestone 3)
 
 `voxcraft_runner.py` falls back to the NumPy simulator automatically when
 `voxcraft-sim` is not found. To enable the high-fidelity backend:
@@ -231,4 +231,4 @@ Run `scripts/run_baseline.py` to regenerate artifacts, then view plots in
 
 ## Contact
 
-Mrunal Kotkar — mrunalsuhas.kotkar@sjsu.edu
+Mrunal Kotkar: mrunalsuhas.kotkar@sjsu.edu
